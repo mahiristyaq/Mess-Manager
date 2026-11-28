@@ -4,6 +4,17 @@ A fast, offline-capable Progressive Web Application (PWA) built with **React 19,
 
 ---
 
+## 🌐 Live App & 📱 Android APK
+
+- **Web App (Any Browser / PC & iOS Installable PWA):** [https://mess-manager-xi.vercel.app](https://mess-manager-xi.vercel.app)
+  - Works in any browser (Chrome, Edge, Safari, Firefox, Brave).
+  - **Install on PC (Windows/macOS):** Open in Chrome or Edge and click the **Install** icon in the address bar.
+  - **Install on iOS:** Open in Safari → **Share** → **Add to Home Screen**.
+- **Android App (APK):** [Download Latest APK (`MessManager.mir.apk`)](https://github.com/mahiristyaq/Mess-Manager/releases/latest/download/MessManager.mir.apk) · [All Releases](https://github.com/mahiristyaq/Mess-Manager/releases)
+  - Packaged as a Trusted Web Activity (TWA) — runs full-screen as an Android app and stays in sync with the live web app and Firebase backend.
+
+---
+
 ## ✨ Key Features
 
 - **📊 Live Dashboard & Auto Current Month**: Always opens on the current calendar month (`YYYY-MM`) by default, displaying live Meal Rate (`মোট বাজার খরচ ÷ মোট মিল`), Total Market Expenses, Total Meals, Active Members, and individual Receivable/Payable (`পাবে / দেবে`) balances.
@@ -27,6 +38,8 @@ A fast, offline-capable Progressive Web Application (PWA) built with **React 19,
 ```text
 Mess-Manager/
 ├── public/                     # Static PWA icons, manifest.json & favicon
+│   └── .well-known/
+│       └── assetlinks.json     # Digital Asset Links for Android TWA verification
 ├── src/
 │   ├── components/
 │   │   ├── modals/
