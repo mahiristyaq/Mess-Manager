@@ -1,10 +1,10 @@
-# 🍽️ Mess Manager (মেস ম্যানেজার)
+# Mess Manager (মেস ম্যানেজার)
 
 A fast, offline-capable Progressive Web Application (PWA) built with **React 19, TypeScript, Tailwind CSS, and Firebase Firestore** for managing shared living expenses, daily meal tracking, market expenses, and monthly financial settlements.
 
 ---
 
-## 🌐 Live App & 📱 Android APK
+## Live App & Android APK
 
 - **Web App (Any Browser / PC & iOS Installable PWA):** [https://mess-manager-xi.vercel.app](https://mess-manager-xi.vercel.app)
   - Works in any browser (Chrome, Edge, Safari, Firefox, Brave).
@@ -15,25 +15,25 @@ A fast, offline-capable Progressive Web Application (PWA) built with **React 19,
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-- **📊 Live Dashboard & Auto Current Month**: Always opens on the current calendar month (`YYYY-MM`) by default, displaying live Meal Rate (`মোট বাজার খরচ ÷ মোট মিল`), Total Market Expenses, Total Meals, Active Members, and individual Receivable/Payable (`পাবে / দেবে`) balances.
-- **🍛 Smart Daily Meal Tracker**: Track daily meals per member with `+` / `-` steppers, `+০.৫` half-meal toggles, and 1-tap presets (`সবার ০`, `সবার ১`, `সবার ২`).
-- **🛍️ Market Expense Ledger**: Add, edit, filter by member, and export monthly market expenses to CSV. Includes automatic local draft recovery if the modal closes unexpectedly.
-- **📑 Final Settlement Report (চূড়ান্ত হিসাব)**: Switch between a mobile-fitted **Full Table View** (zero horizontal scroll cutoff) and **Detailed Card View**. Export reports to CSV or download/restore full JSON backups.
-- **👥 Historical-Safe Member Management**:
+- **Live Dashboard & Auto Current Month**: Always opens on the current calendar month (`YYYY-MM`) by default, displaying live Meal Rate (`মোট বাজার খরচ ÷ মোট মিল`), Total Market Expenses, Total Meals, Active Members, and individual Receivable/Payable (`পাবে / দেবে`) balances.
+- **Smart Daily Meal Tracker**: Track daily meals per member with `+` / `-` steppers, `+০.৫` half-meal toggles, and 1-tap presets (`সবার ০`, `সবার ১`, `সবার ২`).
+- **Market Expense Ledger**: Add, edit, filter by member, and export monthly market expenses to CSV. Includes automatic local draft recovery if the modal closes unexpectedly.
+- **Final Settlement Report (চূড়ান্ত হিসাব)**: Switch between a mobile-fitted **Full Table View** (zero horizontal scroll cutoff) and **Detailed Card View**. Export reports to CSV or download/restore full JSON backups.
+- **Historical-Safe Member Management**:
   - **Add Member**: Automatically tags new members with `joinedMonth` so past months' member counts and fixed-cost shares remain 100% untouched.
   - **Remove Member**: Supports scheduling a member's departure starting next month (`leftMonth`) so current and past month sheets stay intact.
-- **🔐 Enhanced Security & Manager Lock**:
+- **Enhanced Security & Manager Lock**:
   - **SHA-256 PIN Hashing** with **Brute-Force Lockout Protection** (30s cooldown after 5 failed attempts).
   - **Auto Month Locking**: Past months lock automatically after the 5th of the new month for regular members unless unlocked by the Manager.
   - **Hardened Firestore Rules**: Anti-enumeration (`allow get` only, `allow list: if false`) and strict schema/size validation.
-- **🌐 Bilingual & Multi-Currency**: Instant switching between **বাংলা (Bangla)** and **English**, plus support for **9 currencies** (`BDT ৳`, `USD $`, `EUR €`, `GBP £`, `INR ₹`, `SAR ﷼`, `AED د.إ`, `CAD C$`, `MYR RM`).
-- **📲 Installable PWA & Offline-First Sync**: Works seamlessly offline with IndexedDB/LocalStorage persistence and syncs automatically in real time when back online.
+- **Bilingual & Multi-Currency**: Instant switching between **বাংলা (Bangla)** and **English**, plus support for **9 currencies** (`BDT ৳`, `USD $`, `EUR €`, `GBP £`, `INR ₹`, `SAR ﷼`, `AED د.إ`, `CAD C$`, `MYR RM`).
+- **Installable PWA & Offline-First Sync**: Works seamlessly offline with IndexedDB/LocalStorage persistence and syncs automatically in real time when back online.
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```text
 Mess-Manager/
@@ -84,7 +84,7 @@ Mess-Manager/
 
 ---
 
-## 🚀 Getting Started Locally
+## Getting Started Locally
 
 ### 1. Clone the repository
 ```bash
