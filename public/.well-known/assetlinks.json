@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.mess_manager_xi.twa",
+        "sha256_cert_fingerprints": ["89:6F:8D:65:89:11:E1:5C:BA:26:BA:A4:E4:F8:A0:39:CD:EE:D7:8E:F5:DD:5C:FD:55:15:8E:00:1C:E1:62:35"]
+      }
+    }]
